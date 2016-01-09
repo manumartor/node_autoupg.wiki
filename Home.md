@@ -21,5 +21,8 @@ Y lo siguiente, independientemente del tipo de paquete que se vaya a utilizar pa
 ## Upgrade mediante git
 
 
+## Upgrade mediante tar, tgz, tg.bz2...
+
+
 ## autoupg.json
 
